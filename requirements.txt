@@ -2,3 +2,10 @@ pymupdf
 sentence-transformers
 numpy
 qdrant-client
+rank-bm25
+snowballstemmer
+ollama
+tiktoken
+pydantic
+fastapi
+uvicorn

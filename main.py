@@ -5,6 +5,7 @@ from sentence_transformers import SentenceTransformer
 
 from src.ingestion import extract_pdf
 from src.chunking import chunk_pages
+from src.metadata import extract_metadata, build_metadata_chunks
 
 model = SentenceTransformer(
     "all-MiniLM-L6-v2",
@@ -19,6 +20,17 @@ chunks = chunk_pages(
     chunk_size=200,
     overlap=40
 )
+
+metadata = extract_metadata(pages)
+
+print("Metadata:", json.dumps(metadata, indent=2, ensure_ascii=False))
+
+if pages:
+    chunks = build_metadata_chunks(
+        metadata,
+        pages[0]["source"],
+        model.tokenizer
+    ) + chunks
 
 print("Extracted pages: ", len(pages))
 print("Total chunks: ", len(chunks))

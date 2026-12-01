@@ -1,0 +1,1628 @@
+[
+  {
+    "strategy": "dense",
+    "k": 5,
+    "summary": {
+      "precision": 0.2064516129032258,
+      "recall": 0.5010752688172043,
+      "f1": 0.2801331285202253,
+      "rr": 0.5118279569892473,
+      "ndcg": 0.4135962894794752,
+      "hit_rate": 0.7096774193548387,
+      "median_latency_ms": 2065.393699995184
+    },
+    "records": [
+      {
+        "question_id": "Q001",
+        "ranking": [
+          "sample.pdf:meta",
+          "sample.pdf:5:480",
+          "sample.pdf:18:640",
+          "sample.pdf:20:160",
+          "sample.pdf:19:0"
+        ],
+        "latency_ms": 2050.3451000040513,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q002",
+        "ranking": [
+          "sample.pdf:meta",
+          "sample.pdf:18:640",
+          "sample.pdf:5:480",
+          "sample.pdf:18:480",
+          "sample.pdf:7:0"
+        ],
+        "latency_ms": 2049.480499998026,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q003",
+        "ranking": [
+          "sample.pdf:meta",
+          "sample.pdf:5:480",
+          "sample.pdf:18:640",
+          "sample.pdf:7:0",
+          "sample.pdf:21:0"
+        ],
+        "latency_ms": 2065.194700000575,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q004",
+        "ranking": [
+          "sample.pdf:18:640",
+          "sample.pdf:3:480",
+          "sample.pdf:20:0",
+          "sample.pdf:4:0",
+          "sample.pdf:17:320"
+        ],
+        "latency_ms": 2054.3674000000465,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.20000000000000004,
+        "rr": 0.5,
+        "ndcg": 0.34682701588852316,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q005",
+        "ranking": [
+          "sample.pdf:11:0",
+          "sample.pdf:4:160",
+          "sample.pdf:9:160",
+          "sample.pdf:3:0",
+          "sample.pdf:16:160"
+        ],
+        "latency_ms": 2062.0137000005343,
+        "precision": 0.2,
+        "recall": 0.3333333333333333,
+        "f1": 0.25,
+        "rr": 1.0,
+        "ndcg": 0.6735439182299785,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q006",
+        "ranking": [
+          "sample.pdf:11:0",
+          "sample.pdf:9:0",
+          "sample.pdf:3:0",
+          "sample.pdf:10:320",
+          "sample.pdf:15:0"
+        ],
+        "latency_ms": 2075.534300005529,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 0.25,
+        "ndcg": 0.43067655807339306,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q007",
+        "ranking": [
+          "sample.pdf:2:160",
+          "sample.pdf:abstract:0",
+          "sample.pdf:4:160",
+          "sample.pdf:2:320",
+          "sample.pdf:4:320"
+        ],
+        "latency_ms": 2055.707399995299,
+        "precision": 0.2,
+        "recall": 0.3333333333333333,
+        "f1": 0.25,
+        "rr": 1.0,
+        "ndcg": 0.541942129480027,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q008",
+        "ranking": [
+          "sample.pdf:4:480",
+          "sample.pdf:7:0",
+          "sample.pdf:6:480",
+          "sample.pdf:7:480",
+          "sample.pdf:5:320"
+        ],
+        "latency_ms": 2076.7691000000923,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q009",
+        "ranking": [
+          "sample.pdf:7:0",
+          "sample.pdf:5:320",
+          "sample.pdf:6:480",
+          "sample.pdf:3:320",
+          "sample.pdf:4:0"
+        ],
+        "latency_ms": 2066.8839999998454,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q010",
+        "ranking": [
+          "sample.pdf:4:160",
+          "sample.pdf:10:0",
+          "sample.pdf:1:320",
+          "sample.pdf:16:480",
+          "sample.pdf:5:0"
+        ],
+        "latency_ms": 2058.358300004329,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 0.2,
+        "ndcg": 0.38685280723454163,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q011",
+        "ranking": [
+          "sample.pdf:9:480",
+          "sample.pdf:12:320",
+          "sample.pdf:14:320",
+          "sample.pdf:11:480",
+          "sample.pdf:12:0"
+        ],
+        "latency_ms": 2079.48779999424,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q012",
+        "ranking": [
+          "sample.pdf:7:480",
+          "sample.pdf:6:320",
+          "sample.pdf:7:160",
+          "sample.pdf:6:480",
+          "sample.pdf:7:0"
+        ],
+        "latency_ms": 2080.9502999982215,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "rr": 0.5,
+        "ndcg": 0.6419288461539238,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q013",
+        "ranking": [
+          "sample.pdf:10:0",
+          "sample.pdf:4:160",
+          "sample.pdf:3:320",
+          "sample.pdf:4:320",
+          "sample.pdf:6:0"
+        ],
+        "latency_ms": 2065.4314999992494,
+        "precision": 0.4,
+        "recall": 0.6666666666666666,
+        "f1": 0.5,
+        "rr": 1.0,
+        "ndcg": 0.6508205185601091,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q014",
+        "ranking": [
+          "sample.pdf:1:320",
+          "sample.pdf:2:0",
+          "sample.pdf:3:0",
+          "sample.pdf:4:320",
+          "sample.pdf:16:160"
+        ],
+        "latency_ms": 2068.2732999994187,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q015",
+        "ranking": [
+          "sample.pdf:14:480",
+          "sample.pdf:7:160",
+          "sample.pdf:6:480",
+          "sample.pdf:7:0",
+          "sample.pdf:7:480"
+        ],
+        "latency_ms": 2062.864899999113,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q016",
+        "ranking": [
+          "sample.pdf:3:320",
+          "sample.pdf:7:0",
+          "sample.pdf:5:320",
+          "sample.pdf:4:160",
+          "sample.pdf:2:480"
+        ],
+        "latency_ms": 2054.973300000711,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 0.3333333333333333,
+        "ndcg": 0.3065735963827292,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q017",
+        "ranking": [
+          "sample.pdf:4:320",
+          "sample.pdf:4:160",
+          "sample.pdf:6:0",
+          "sample.pdf:8:320",
+          "sample.pdf:3:160"
+        ],
+        "latency_ms": 2076.959699996223,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 0.3333333333333333,
+        "ndcg": 0.3065735963827292,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q018",
+        "ranking": [
+          "sample.pdf:7:320",
+          "sample.pdf:7:480",
+          "sample.pdf:7:160",
+          "sample.pdf:7:0",
+          "sample.pdf:8:0"
+        ],
+        "latency_ms": 2067.109800002072,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444445,
+        "rr": 0.5,
+        "ndcg": 0.5014223103815486,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q019",
+        "ranking": [
+          "sample.pdf:7:160",
+          "sample.pdf:7:320",
+          "sample.pdf:7:0",
+          "sample.pdf:8:0",
+          "sample.pdf:7:480"
+        ],
+        "latency_ms": 2063.483500001894,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 0.25,
+        "ndcg": 0.43067655807339306,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q020",
+        "ranking": [
+          "sample.pdf:8:160",
+          "sample.pdf:4:160",
+          "sample.pdf:4:320",
+          "sample.pdf:7:480",
+          "sample.pdf:8:0"
+        ],
+        "latency_ms": 2060.8004000023357,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q021",
+        "ranking": [
+          "sample.pdf:12:320",
+          "sample.pdf:10:160",
+          "sample.pdf:9:480",
+          "sample.pdf:14:320",
+          "sample.pdf:12:0"
+        ],
+        "latency_ms": 2068.73149999592,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q022",
+        "ranking": [
+          "sample.pdf:10:320",
+          "sample.pdf:14:320",
+          "sample.pdf:10:160",
+          "sample.pdf:9:480",
+          "sample.pdf:12:0"
+        ],
+        "latency_ms": 2065.393699995184,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "rr": 1.0,
+        "ndcg": 0.9197207891481876,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q023",
+        "ranking": [
+          "sample.pdf:14:320",
+          "sample.pdf:12:320",
+          "sample.pdf:10:320",
+          "sample.pdf:10:160",
+          "sample.pdf:11:480"
+        ],
+        "latency_ms": 2052.489300003799,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q024",
+        "ranking": [
+          "sample.pdf:14:480",
+          "sample.pdf:13:320",
+          "sample.pdf:14:640",
+          "sample.pdf:13:160",
+          "sample.pdf:13:0"
+        ],
+        "latency_ms": 2038.1338000006508,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.7499999999999999,
+        "rr": 1.0,
+        "ndcg": 0.723072095276683,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q025",
+        "ranking": [
+          "sample.pdf:20:640",
+          "sample.pdf:20:160",
+          "sample.pdf:1:160",
+          "sample.pdf:4:320",
+          "sample.pdf:18:0"
+        ],
+        "latency_ms": 2070.449099999678,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.7499999999999999,
+        "rr": 1.0,
+        "ndcg": 0.6064099318909533,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q026",
+        "ranking": [
+          "sample.pdf:18:0",
+          "sample.pdf:18:480",
+          "sample.pdf:4:0",
+          "sample.pdf:17:480",
+          "sample.pdf:17:160"
+        ],
+        "latency_ms": 2073.2059000001755,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444445,
+        "rr": 1.0,
+        "ndcg": 0.49722016360463706,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q027",
+        "ranking": [
+          "sample.pdf:19:320",
+          "sample.pdf:19:160",
+          "sample.pdf:20:640",
+          "sample.pdf:17:480",
+          "sample.pdf:21:480"
+        ],
+        "latency_ms": 2081.331900000805,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q028",
+        "ranking": [
+          "sample.pdf:18:640",
+          "sample.pdf:20:0",
+          "sample.pdf:21:0",
+          "sample.pdf:4:480",
+          "sample.pdf:3:480"
+        ],
+        "latency_ms": 2078.9675999985775,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 0.5,
+        "ndcg": 0.38685280723454163,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q029",
+        "ranking": [
+          "sample.pdf:19:480",
+          "sample.pdf:20:160",
+          "sample.pdf:7:0",
+          "sample.pdf:15:160",
+          "sample.pdf:18:640"
+        ],
+        "latency_ms": 2064.1077000036603,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q030",
+        "ranking": [
+          "sample.pdf:15:160",
+          "sample.pdf:9:0",
+          "sample.pdf:9:160",
+          "sample.pdf:1:320",
+          "sample.pdf:9:320"
+        ],
+        "latency_ms": 2072.692300003837,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q031",
+        "ranking": [
+          "sample.pdf:6:480",
+          "sample.pdf:7:480",
+          "sample.pdf:5:160",
+          "sample.pdf:4:480",
+          "sample.pdf:8:320"
+        ],
+        "latency_ms": 2056.6751999940607,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      }
+    ]
+  },
+  {
+    "strategy": "hybrid",
+    "k": 5,
+    "summary": {
+      "precision": 0.23225806451612904,
+      "recall": 0.5951612903225807,
+      "f1": 0.31981566820276497,
+      "rr": 0.6516129032258065,
+      "ndcg": 0.5358781237889853,
+      "hit_rate": 0.7741935483870968,
+      "median_latency_ms": 2057.393499999307
+    },
+    "records": [
+      {
+        "question_id": "Q001",
+        "ranking": [
+          "sample.pdf:meta",
+          "sample.pdf:6:0",
+          "sample.pdf:20:320",
+          "sample.pdf:19:160",
+          "sample.pdf:20:480"
+        ],
+        "latency_ms": 2058.6342999959015,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q002",
+        "ranking": [
+          "sample.pdf:meta",
+          "sample.pdf:20:640",
+          "sample.pdf:20:320",
+          "sample.pdf:6:0",
+          "sample.pdf:7:0"
+        ],
+        "latency_ms": 2045.8725999997114,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q003",
+        "ranking": [
+          "sample.pdf:meta",
+          "sample.pdf:20:320",
+          "sample.pdf:19:480",
+          "sample.pdf:19:160",
+          "sample.pdf:7:320"
+        ],
+        "latency_ms": 2058.591000000888,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q004",
+        "ranking": [
+          "sample.pdf:3:480",
+          "sample.pdf:18:640",
+          "sample.pdf:20:0",
+          "sample.pdf:4:0",
+          "sample.pdf:5:320"
+        ],
+        "latency_ms": 2042.6626999978907,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.20000000000000004,
+        "rr": 1.0,
+        "ndcg": 0.5497078144203298,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q005",
+        "ranking": [
+          "sample.pdf:11:0",
+          "sample.pdf:4:160",
+          "sample.pdf:9:160",
+          "sample.pdf:12:0",
+          "sample.pdf:abstract:0"
+        ],
+        "latency_ms": 2077.93859999947,
+        "precision": 0.4,
+        "recall": 0.6666666666666666,
+        "f1": 0.5,
+        "rr": 1.0,
+        "ndcg": 0.7852134991855584,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q006",
+        "ranking": [
+          "sample.pdf:11:0",
+          "sample.pdf:10:320",
+          "sample.pdf:3:0",
+          "sample.pdf:5:0",
+          "sample.pdf:10:160"
+        ],
+        "latency_ms": 2062.9373000047053,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q007",
+        "ranking": [
+          "sample.pdf:2:160",
+          "sample.pdf:abstract:0",
+          "sample.pdf:4:160",
+          "sample.pdf:2:480",
+          "sample.pdf:2:320"
+        ],
+        "latency_ms": 2068.27340000018,
+        "precision": 0.2,
+        "recall": 0.3333333333333333,
+        "f1": 0.25,
+        "rr": 1.0,
+        "ndcg": 0.541942129480027,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q008",
+        "ranking": [
+          "sample.pdf:meta",
+          "sample.pdf:5:320",
+          "sample.pdf:18:0",
+          "sample.pdf:7:320",
+          "sample.pdf:4:480"
+        ],
+        "latency_ms": 2057.7573999980814,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q009",
+        "ranking": [
+          "sample.pdf:6:480",
+          "sample.pdf:5:320",
+          "sample.pdf:5:160",
+          "sample.pdf:7:0",
+          "sample.pdf:4:320"
+        ],
+        "latency_ms": 2073.437600003672,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q010",
+        "ranking": [
+          "sample.pdf:10:0",
+          "sample.pdf:4:160",
+          "sample.pdf:5:0",
+          "sample.pdf:10:160",
+          "sample.pdf:4:320"
+        ],
+        "latency_ms": 2072.3084999990533,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q011",
+        "ranking": [
+          "sample.pdf:9:480",
+          "sample.pdf:12:0",
+          "sample.pdf:9:320",
+          "sample.pdf:12:320",
+          "sample.pdf:14:320"
+        ],
+        "latency_ms": 2065.0628000003053,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "rr": 1.0,
+        "ndcg": 0.9197207891481876,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q012",
+        "ranking": [
+          "sample.pdf:6:320",
+          "sample.pdf:7:480",
+          "sample.pdf:7:320",
+          "sample.pdf:13:0",
+          "sample.pdf:13:160"
+        ],
+        "latency_ms": 2057.393499999307,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 1.0,
+        "ndcg": 0.7871546029909718,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q013",
+        "ranking": [
+          "sample.pdf:10:0",
+          "sample.pdf:4:320",
+          "sample.pdf:4:160",
+          "sample.pdf:10:160",
+          "sample.pdf:6:0"
+        ],
+        "latency_ms": 2050.926799995068,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.7499999999999999,
+        "rr": 1.0,
+        "ndcg": 0.8529278650606568,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q014",
+        "ranking": [
+          "sample.pdf:6:160",
+          "sample.pdf:1:320",
+          "sample.pdf:2:0",
+          "sample.pdf:10:0",
+          "sample.pdf:4:320"
+        ],
+        "latency_ms": 2053.621800005203,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q015",
+        "ranking": [
+          "sample.pdf:7:160",
+          "sample.pdf:6:480",
+          "sample.pdf:7:480",
+          "sample.pdf:12:320",
+          "sample.pdf:14:480"
+        ],
+        "latency_ms": 2050.625799995032,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q016",
+        "ranking": [
+          "sample.pdf:5:320",
+          "sample.pdf:4:160",
+          "sample.pdf:5:480",
+          "sample.pdf:7:0",
+          "sample.pdf:5:0"
+        ],
+        "latency_ms": 2071.0837000005995,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "rr": 1.0,
+        "ndcg": 0.9197207891481876,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q017",
+        "ranking": [
+          "sample.pdf:4:320",
+          "sample.pdf:4:160",
+          "sample.pdf:10:0",
+          "sample.pdf:7:320",
+          "sample.pdf:8:320"
+        ],
+        "latency_ms": 2072.575099999085,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q018",
+        "ranking": [
+          "sample.pdf:7:320",
+          "sample.pdf:7:480",
+          "sample.pdf:7:160",
+          "sample.pdf:7:0",
+          "sample.pdf:8:320"
+        ],
+        "latency_ms": 2045.7354999962263,
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1": 0.22222222222222224,
+        "rr": 0.5,
+        "ndcg": 0.31083481571321947,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q019",
+        "ranking": [
+          "sample.pdf:7:160",
+          "sample.pdf:7:320",
+          "sample.pdf:8:0",
+          "sample.pdf:8:160",
+          "sample.pdf:7:0"
+        ],
+        "latency_ms": 2054.6604999981355,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q020",
+        "ranking": [
+          "sample.pdf:8:160",
+          "sample.pdf:8:0",
+          "sample.pdf:7:480",
+          "sample.pdf:8:320",
+          "sample.pdf:7:320"
+        ],
+        "latency_ms": 2086.277500005963,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q021",
+        "ranking": [
+          "sample.pdf:10:160",
+          "sample.pdf:12:320",
+          "sample.pdf:10:0",
+          "sample.pdf:9:480",
+          "sample.pdf:14:320"
+        ],
+        "latency_ms": 2037.3160000017378,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q022",
+        "ranking": [
+          "sample.pdf:10:320",
+          "sample.pdf:10:160",
+          "sample.pdf:14:320",
+          "sample.pdf:12:0",
+          "sample.pdf:11:0"
+        ],
+        "latency_ms": 2049.518799998623,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q023",
+        "ranking": [
+          "sample.pdf:12:320",
+          "sample.pdf:11:480",
+          "sample.pdf:14:320",
+          "sample.pdf:13:320",
+          "sample.pdf:11:160"
+        ],
+        "latency_ms": 2105.7265999988886,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 0.2,
+        "ndcg": 0.38685280723454163,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q024",
+        "ranking": [
+          "sample.pdf:14:480",
+          "sample.pdf:13:320",
+          "sample.pdf:13:160",
+          "sample.pdf:14:640",
+          "sample.pdf:12:320"
+        ],
+        "latency_ms": 2025.0115999951959,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.7499999999999999,
+        "rr": 1.0,
+        "ndcg": 0.7497534568197889,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q025",
+        "ranking": [
+          "sample.pdf:20:640",
+          "sample.pdf:1:160",
+          "sample.pdf:4:320",
+          "sample.pdf:17:480",
+          "sample.pdf:20:480"
+        ],
+        "latency_ms": 2061.65090000286,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.7499999999999999,
+        "rr": 1.0,
+        "ndcg": 0.7276545800191442,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q026",
+        "ranking": [
+          "sample.pdf:18:0",
+          "sample.pdf:18:480",
+          "sample.pdf:17:480",
+          "sample.pdf:15:480",
+          "sample.pdf:17:320"
+        ],
+        "latency_ms": 2038.507799996296,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444445,
+        "rr": 1.0,
+        "ndcg": 0.49722016360463706,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q027",
+        "ranking": [
+          "sample.pdf:19:320",
+          "sample.pdf:19:160",
+          "sample.pdf:14:320",
+          "sample.pdf:19:480",
+          "sample.pdf:6:0"
+        ],
+        "latency_ms": 2056.653500003449,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q028",
+        "ranking": [
+          "sample.pdf:20:0",
+          "sample.pdf:3:480",
+          "sample.pdf:21:0",
+          "sample.pdf:5:320",
+          "sample.pdf:20:320"
+        ],
+        "latency_ms": 2044.4470000002184,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q029",
+        "ranking": [
+          "sample.pdf:19:480",
+          "sample.pdf:13:160",
+          "sample.pdf:15:480",
+          "sample.pdf:15:320",
+          "sample.pdf:15:160"
+        ],
+        "latency_ms": 2047.5644000034663,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q030",
+        "ranking": [
+          "sample.pdf:16:480",
+          "sample.pdf:10:0",
+          "sample.pdf:9:160",
+          "sample.pdf:1:320",
+          "sample.pdf:4:320"
+        ],
+        "latency_ms": 2070.5993000010494,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q031",
+        "ranking": [
+          "sample.pdf:5:160",
+          "sample.pdf:19:320",
+          "sample.pdf:4:480",
+          "sample.pdf:8:320",
+          "sample.pdf:19:480"
+        ],
+        "latency_ms": 2049.4332000016584,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      }
+    ]
+  },
+  {
+    "strategy": "reranked",
+    "k": 5,
+    "summary": {
+      "precision": 0.2903225806451613,
+      "recall": 0.7763440860215054,
+      "f1": 0.40371223758320535,
+      "rr": 0.8978494623655914,
+      "ndcg": 0.7891661320909811,
+      "hit_rate": 0.9354838709677419,
+      "median_latency_ms": 2603.498699994816
+    },
+    "records": [
+      {
+        "question_id": "Q001",
+        "ranking": [
+          "sample.pdf:meta",
+          "sample.pdf:20:320",
+          "sample.pdf:7:320",
+          "sample.pdf:20:480",
+          "sample.pdf:20:640"
+        ],
+        "latency_ms": 2517.495100000815,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q002",
+        "ranking": [
+          "sample.pdf:meta",
+          "sample.pdf:20:640",
+          "sample.pdf:21:320",
+          "sample.pdf:20:480",
+          "sample.pdf:20:320"
+        ],
+        "latency_ms": 2569.506799998635,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q003",
+        "ranking": [
+          "sample.pdf:20:320",
+          "sample.pdf:meta",
+          "sample.pdf:21:160",
+          "sample.pdf:20:160",
+          "sample.pdf:7:320"
+        ],
+        "latency_ms": 2488.9126000052784,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q004",
+        "ranking": [
+          "sample.pdf:3:480",
+          "sample.pdf:20:0",
+          "sample.pdf:18:640",
+          "sample.pdf:3:320",
+          "sample.pdf:5:320"
+        ],
+        "latency_ms": 2439.761499997985,
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "rr": 1.0,
+        "ndcg": 0.7864540838809249,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q005",
+        "ranking": [
+          "sample.pdf:11:0",
+          "sample.pdf:12:0",
+          "sample.pdf:15:0",
+          "sample.pdf:14:480",
+          "sample.pdf:11:480"
+        ],
+        "latency_ms": 2618.8610999961384,
+        "precision": 0.2,
+        "recall": 0.3333333333333333,
+        "f1": 0.25,
+        "rr": 1.0,
+        "ndcg": 0.6735439182299785,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q006",
+        "ranking": [
+          "sample.pdf:10:320",
+          "sample.pdf:11:0",
+          "sample.pdf:10:160",
+          "sample.pdf:3:0",
+          "sample.pdf:2:0"
+        ],
+        "latency_ms": 2667.563599999994,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q007",
+        "ranking": [
+          "sample.pdf:2:160",
+          "sample.pdf:abstract:0",
+          "sample.pdf:1:0",
+          "sample.pdf:2:320",
+          "sample.pdf:4:160"
+        ],
+        "latency_ms": 2521.935400000075,
+        "precision": 0.2,
+        "recall": 0.3333333333333333,
+        "f1": 0.25,
+        "rr": 1.0,
+        "ndcg": 0.541942129480027,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q008",
+        "ranking": [
+          "sample.pdf:5:320",
+          "sample.pdf:meta",
+          "sample.pdf:6:0",
+          "sample.pdf:10:0",
+          "sample.pdf:5:0"
+        ],
+        "latency_ms": 2730.2239000055124,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "hit_rate": 0.0
+      },
+      {
+        "question_id": "Q009",
+        "ranking": [
+          "sample.pdf:5:160",
+          "sample.pdf:5:0",
+          "sample.pdf:10:0",
+          "sample.pdf:15:320",
+          "sample.pdf:4:320"
+        ],
+        "latency_ms": 2558.0785000056494,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q010",
+        "ranking": [
+          "sample.pdf:5:0",
+          "sample.pdf:4:320",
+          "sample.pdf:4:160",
+          "sample.pdf:10:160",
+          "sample.pdf:10:0"
+        ],
+        "latency_ms": 2542.0596999974805,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q011",
+        "ranking": [
+          "sample.pdf:9:320",
+          "sample.pdf:9:480",
+          "sample.pdf:10:0",
+          "sample.pdf:10:160",
+          "sample.pdf:13:0"
+        ],
+        "latency_ms": 2458.9103999969666,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q012",
+        "ranking": [
+          "sample.pdf:6:320",
+          "sample.pdf:7:320",
+          "sample.pdf:6:480",
+          "sample.pdf:13:0",
+          "sample.pdf:7:480"
+        ],
+        "latency_ms": 2598.1835999991745,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "rr": 1.0,
+        "ndcg": 0.95583058934618,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q013",
+        "ranking": [
+          "sample.pdf:10:0",
+          "sample.pdf:10:160",
+          "sample.pdf:6:0",
+          "sample.pdf:3:320",
+          "sample.pdf:4:320"
+        ],
+        "latency_ms": 2662.650999998732,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.7499999999999999,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q014",
+        "ranking": [
+          "sample.pdf:5:0",
+          "sample.pdf:6:160",
+          "sample.pdf:6:320",
+          "sample.pdf:7:0",
+          "sample.pdf:2:0"
+        ],
+        "latency_ms": 2677.112199999101,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q015",
+        "ranking": [
+          "sample.pdf:13:0",
+          "sample.pdf:13:160",
+          "sample.pdf:12:320",
+          "sample.pdf:15:160",
+          "sample.pdf:7:160"
+        ],
+        "latency_ms": 2603.498699994816,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q016",
+        "ranking": [
+          "sample.pdf:5:320",
+          "sample.pdf:5:480",
+          "sample.pdf:5:0",
+          "sample.pdf:3:320",
+          "sample.pdf:7:480"
+        ],
+        "latency_ms": 2630.1804000031552,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q017",
+        "ranking": [
+          "sample.pdf:6:0",
+          "sample.pdf:5:0",
+          "sample.pdf:8:320",
+          "sample.pdf:9:160",
+          "sample.pdf:8:0"
+        ],
+        "latency_ms": 2563.524699995469,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q018",
+        "ranking": [
+          "sample.pdf:7:480",
+          "sample.pdf:8:0",
+          "sample.pdf:7:160",
+          "sample.pdf:7:320",
+          "sample.pdf:1:0"
+        ],
+        "latency_ms": 2525.0486000004457,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444445,
+        "rr": 1.0,
+        "ndcg": 0.8034963425372434,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q019",
+        "ranking": [
+          "sample.pdf:8:0",
+          "sample.pdf:7:320",
+          "sample.pdf:7:160",
+          "sample.pdf:8:160",
+          "sample.pdf:7:0"
+        ],
+        "latency_ms": 2622.237199997471,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q020",
+        "ranking": [
+          "sample.pdf:8:160",
+          "sample.pdf:8:0",
+          "sample.pdf:8:320",
+          "sample.pdf:7:480",
+          "sample.pdf:4:320"
+        ],
+        "latency_ms": 2772.3747999989428,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q021",
+        "ranking": [
+          "sample.pdf:10:160",
+          "sample.pdf:13:0",
+          "sample.pdf:13:160",
+          "sample.pdf:14:480",
+          "sample.pdf:10:0"
+        ],
+        "latency_ms": 2620.721599996614,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q022",
+        "ranking": [
+          "sample.pdf:10:160",
+          "sample.pdf:10:320",
+          "sample.pdf:11:0",
+          "sample.pdf:11:160",
+          "sample.pdf:13:320"
+        ],
+        "latency_ms": 2597.156799994991,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q023",
+        "ranking": [
+          "sample.pdf:11:160",
+          "sample.pdf:13:160",
+          "sample.pdf:11:320",
+          "sample.pdf:13:320",
+          "sample.pdf:15:0"
+        ],
+        "latency_ms": 2588.3879999964847,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q024",
+        "ranking": [
+          "sample.pdf:13:320",
+          "sample.pdf:14:480",
+          "sample.pdf:13:160",
+          "sample.pdf:15:160",
+          "sample.pdf:14:640"
+        ],
+        "latency_ms": 2626.5905999971437,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.7499999999999999,
+        "rr": 0.5,
+        "ndcg": 0.6305667822198809,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q025",
+        "ranking": [
+          "sample.pdf:20:640",
+          "sample.pdf:4:320",
+          "sample.pdf:1:160",
+          "sample.pdf:17:480",
+          "sample.pdf:4:160"
+        ],
+        "latency_ms": 2526.3740999944275,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.7499999999999999,
+        "rr": 1.0,
+        "ndcg": 0.6310385047070085,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q026",
+        "ranking": [
+          "sample.pdf:18:0",
+          "sample.pdf:17:480",
+          "sample.pdf:18:480",
+          "sample.pdf:19:160",
+          "sample.pdf:17:320"
+        ],
+        "latency_ms": 2635.8773999963887,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444445,
+        "rr": 1.0,
+        "ndcg": 0.4886889733573351,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q027",
+        "ranking": [
+          "sample.pdf:19:320",
+          "sample.pdf:19:160",
+          "sample.pdf:17:160",
+          "sample.pdf:17:0",
+          "sample.pdf:14:320"
+        ],
+        "latency_ms": 2610.7944999967003,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q028",
+        "ranking": [
+          "sample.pdf:20:0",
+          "sample.pdf:3:480",
+          "sample.pdf:5:320",
+          "sample.pdf:18:640",
+          "sample.pdf:5:160"
+        ],
+        "latency_ms": 2540.1846999957343,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "rr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q029",
+        "ranking": [
+          "sample.pdf:20:0",
+          "sample.pdf:19:480",
+          "sample.pdf:15:320",
+          "sample.pdf:9:480",
+          "sample.pdf:20:160"
+        ],
+        "latency_ms": 2681.222400002298,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q030",
+        "ranking": [
+          "sample.pdf:16:480",
+          "sample.pdf:17:0",
+          "sample.pdf:16:0",
+          "sample.pdf:9:160",
+          "sample.pdf:1:320"
+        ],
+        "latency_ms": 2611.3177000006544,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      },
+      {
+        "question_id": "Q031",
+        "ranking": [
+          "sample.pdf:16:0",
+          "sample.pdf:16:160",
+          "sample.pdf:4:480",
+          "sample.pdf:16:480",
+          "sample.pdf:10:160"
+        ],
+        "latency_ms": 2667.140900004597,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.33333333333333337,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "hit_rate": 1.0
+      }
+    ]
+  }
+]

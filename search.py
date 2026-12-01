@@ -1,31 +1,10 @@
-from sentence_transformers import SentenceTransformer
 
-from src.vector_store import(
-    client,
-    COLLECTION
-)
+from src.retrieval import RetrievalPipeline
 
-model = SentenceTransformer(
-    "all-MiniLM-L6-v2",
-    device = "cpu"
-)
-
-def search(query, top_k = 5):
-    query_vector = model.encode(
-        query,
-        normalize_embeddings=True
-    )
-
-    response = client.query_points(
-        collection_name = COLLECTION,
-        query = query_vector.tolist(),
-        limit = top_k,
-        with_payload = True 
-    )
-
-    return response.points
+pipeline = RetrievalPipeline()
 
 while True:
+
     query = input("\nQuestion: ").strip()
 
     if query.lower() == "exit":
@@ -34,14 +13,36 @@ while True:
     if not query:
         continue
 
-    results = search(query)
+    response = pipeline.search(
+        query=query,
+        top_k=5,
+        candidate_k=20
+    )
 
-    for rank, point in enumerate(results, 1):
-        
-        payload = point.payload
+    print(
+        f"\nCandidates: "
+        f"{response['candidate_count']}"
+    )
 
-        print(f"\nResult {rank}")
-        print(f"Score: {point.score:.4f}")
+    print(
+        f"Retrieval: "
+        f"{response['retrieval_ms']:.2f} ms"
+    )
+
+    print(
+        f"Reranking: "
+        f"{response['rerank_ms']:.2f} ms"
+    )
+
+    for rank, result in enumerate(
+        response["results"], 1
+    ):
+
+        payload = result["payload"]
+
+        print(f"\nRank {rank}")
+        print(f"RRF: {result['rrf_score']:.5f}")
+        print(f"Rerank: {result['rerank_score']:.4f}")
         print(f"Source: {payload['source']}")
         print(f"Page: {payload['page']}")
         print(payload["text"][:400])

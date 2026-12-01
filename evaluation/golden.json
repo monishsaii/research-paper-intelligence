@@ -1,0 +1,377 @@
+[
+    {
+        "id": "Q001",
+        "question": "Who are the authors of the paper?",
+        "expected_answer": "Marlene Scardamalia and Carl Bereiter.",
+        "relevance": {
+            "sample.pdf:meta": 3,
+            "sample.pdf:1:0": 3
+        },
+        "answerable": true,
+        "category": "metadata"
+    },
+    {
+        "id": "Q002",
+        "question": "In which journal and year was this paper published?",
+        "expected_answer": "Cognition and Instruction, 1992 (volume 9, issue 3, pages 177-199).",
+        "relevance": {
+            "sample.pdf:meta": 3,
+            "sample.pdf:1:0": 3
+        },
+        "answerable": true,
+        "category": "metadata"
+    },
+    {
+        "id": "Q003",
+        "question": "Which institution are the authors affiliated with?",
+        "expected_answer": "The Centre for Applied Cognitive Science at the Ontario Institute for Studies in Education.",
+        "relevance": {
+            "sample.pdf:1:0": 3
+        },
+        "answerable": true,
+        "category": "metadata"
+    },
+    {
+        "id": "Q004",
+        "question": "What does CSILE stand for?",
+        "expected_answer": "Computer-supported intentional learning environments: a networked system organized around a student-generated database of text and graphical notes.",
+        "relevance": {
+            "sample.pdf:3:320": 3,
+            "sample.pdf:3:480": 3,
+            "sample.pdf:abstract:0": 1,
+            "sample.pdf:1:0": 1,
+            "sample.pdf:1:160": 1
+        },
+        "answerable": true,
+        "category": "definition"
+    },
+    {
+        "id": "Q005",
+        "question": "What are wonderment questions?",
+        "expected_answer": "Questions reflecting curiosity, puzzlement, skepticism, or knowledge-based speculation, in contrast to groping for basic orienting information; they are often aimed at explanation or at resolving discrepancies in knowledge.",
+        "relevance": {
+            "sample.pdf:11:0": 3,
+            "sample.pdf:abstract:0": 2,
+            "sample.pdf:1:0": 2
+        },
+        "answerable": true,
+        "category": "definition"
+    },
+    {
+        "id": "Q006",
+        "question": "What are uneducated guess questions?",
+        "expected_answer": "Yes-no questions that seek basic orienting information as shots in the dark at possible answers, e.g. 'Is water a fossil fuel?'. There were 18 of them in the fossil fuels set.",
+        "relevance": {
+            "sample.pdf:10:320": 3
+        },
+        "answerable": true,
+        "category": "definition"
+    },
+    {
+        "id": "Q007",
+        "question": "What is the difference between text-based and knowledge-based questions?",
+        "expected_answer": "Text-based questions are prompted by a text and are generally about the text; knowledge-based questions spring from a gap or discrepancy in the child's knowledge or a desire to extend it.",
+        "relevance": {
+            "sample.pdf:2:0": 3,
+            "sample.pdf:2:160": 3,
+            "sample.pdf:1:320": 2
+        },
+        "answerable": true,
+        "category": "definition"
+    },
+    {
+        "id": "Q008",
+        "question": "How many studies does the paper report?",
+        "expected_answer": "Three studies.",
+        "relevance": {
+            "sample.pdf:abstract:0": 3,
+            "sample.pdf:1:0": 3,
+            "sample.pdf:4:320": 2
+        },
+        "answerable": true,
+        "category": "methodology"
+    },
+    {
+        "id": "Q009",
+        "question": "Who were the participants in Study 1?",
+        "expected_answer": "Two combined Grade 5-6 classes in an inner-city elementary school with an ethnically and socioeconomically heterogeneous population; both were CSILE classes.",
+        "relevance": {
+            "sample.pdf:5:160": 3
+        },
+        "answerable": true,
+        "category": "methodology"
+    },
+    {
+        "id": "Q010",
+        "question": "What topic was used for question generation in Study 1?",
+        "expected_answer": "Endangered species.",
+        "relevance": {
+            "sample.pdf:5:0": 3
+        },
+        "answerable": true,
+        "category": "methodology"
+    },
+    {
+        "id": "Q011",
+        "question": "Why was fossil fuels chosen as the topic for Study 2?",
+        "expected_answer": "One Grade 5-6 teacher had done a fossil fuels unit, while the other had never completed one and believed his students would have difficulty with it, making it a low prior-knowledge topic.",
+        "relevance": {
+            "sample.pdf:9:320": 3,
+            "sample.pdf:9:480": 3
+        },
+        "answerable": true,
+        "category": "methodology"
+    },
+    {
+        "id": "Q012",
+        "question": "What four rating scales were used to judge the questions?",
+        "expected_answer": "Knowledge Advance, Fact/Explanation, Interest, and Complexity of Search, each a 4-point scale.",
+        "relevance": {
+            "sample.pdf:6:320": 3,
+            "sample.pdf:6:480": 2
+        },
+        "answerable": true,
+        "category": "methodology"
+    },
+    {
+        "id": "Q013",
+        "question": "How long did the knowledge-based question-writing sessions take in Studies 1 and 2?",
+        "expected_answer": "About 50 minutes in Study 1 (5 min introduction, 45 min writing) and 30 minutes in Study 2 (5 min introduction, 25 min writing).",
+        "relevance": {
+            "sample.pdf:6:0": 3,
+            "sample.pdf:10:0": 3,
+            "sample.pdf:10:160": 3
+        },
+        "answerable": true,
+        "category": "methodology"
+    },
+    {
+        "id": "Q014",
+        "question": "Where did the published curriculum questions come from?",
+        "expected_answer": "A unit called Wildlife in Jeopardy from the Federation of Ontario Naturalists (1984); six discussion questions remained after removing recall and opinion questions.",
+        "relevance": {
+            "sample.pdf:6:320": 3
+        },
+        "answerable": true,
+        "category": "methodology"
+    },
+    {
+        "id": "Q015",
+        "question": "How were students' ratings collected in Study 3?",
+        "expected_answer": "49 Grade 5-6 students each rated one set of 22 questions (endangered species or fossil fuels) on a 10-point scale; 25 rated endangered species and 24 rated fossil fuels.",
+        "relevance": {
+            "sample.pdf:13:0": 3,
+            "sample.pdf:13:160": 3
+        },
+        "answerable": true,
+        "category": "methodology"
+    },
+    {
+        "id": "Q016",
+        "question": "How many text-based questions were collected in Study 1, and from how many contributors?",
+        "expected_answer": "104 questions from 20 contributors.",
+        "relevance": {
+            "sample.pdf:5:320": 3,
+            "sample.pdf:5:480": 3
+        },
+        "answerable": true,
+        "category": "results"
+    },
+    {
+        "id": "Q017",
+        "question": "How many questions were produced in the knowledge-based condition of Study 1, and how many were analysed?",
+        "expected_answer": "150 questions by 28 students; after removing sociopolitical questions, 82 natural-science questions were analysed.",
+        "relevance": {
+            "sample.pdf:6:0": 3,
+            "sample.pdf:6:160": 3
+        },
+        "answerable": true,
+        "category": "results"
+    },
+    {
+        "id": "Q018",
+        "question": "What share of questions were rated 3 or higher on Knowledge Advance in the text-based versus knowledge-based condition?",
+        "expected_answer": "4% (4 of 104) in the text-based condition versus 46% (38 questions) in the knowledge-based condition.",
+        "relevance": {
+            "sample.pdf:7:480": 3,
+            "sample.pdf:8:0": 3,
+            "sample.pdf:11:160": 2,
+            "sample.pdf:11:320": 2
+        },
+        "answerable": true,
+        "category": "results"
+    },
+    {
+        "id": "Q019",
+        "question": "What were the mean Knowledge Advance ratings for each condition in Table 1?",
+        "expected_answer": "2.52 for knowledge-based questions, 1.58 for text-based questions, and 1.75 for published curriculum questions.",
+        "relevance": {
+            "sample.pdf:8:0": 3
+        },
+        "answerable": true,
+        "category": "results"
+    },
+    {
+        "id": "Q020",
+        "question": "Did general academic ability explain the difference in question quality?",
+        "expected_answer": "No. Correlations with achievement scores were .03 (text-based, 19 students) and .39 (knowledge-based, 22 students), neither significant, and mean achievement scores were 32 vs 33.",
+        "relevance": {
+            "sample.pdf:8:160": 3
+        },
+        "answerable": true,
+        "category": "results"
+    },
+    {
+        "id": "Q021",
+        "question": "How many questions did students generate on fossil fuels, and how many per student?",
+        "expected_answer": "104 questions, an average of 5.5 per student (vs 5.4 for endangered species).",
+        "relevance": {
+            "sample.pdf:10:160": 3
+        },
+        "answerable": true,
+        "category": "results"
+    },
+    {
+        "id": "Q022",
+        "question": "How many basic information questions were asked about fossil fuels?",
+        "expected_answer": "39 basic information questions.",
+        "relevance": {
+            "sample.pdf:10:160": 3,
+            "sample.pdf:10:320": 3
+        },
+        "answerable": true,
+        "category": "results"
+    },
+    {
+        "id": "Q023",
+        "question": "How many fossil fuels questions were rated as having potential for an advance in conceptual understanding?",
+        "expected_answer": "16 questions (15%), all of the wonderment type.",
+        "relevance": {
+            "sample.pdf:11:160": 3
+        },
+        "answerable": true,
+        "category": "results"
+    },
+    {
+        "id": "Q024",
+        "question": "How well did students' ratings agree with experimenter ratings in Study 3?",
+        "expected_answer": "Averaged student ratings correlated .89 with experimenter ratings for endangered species and .56 for fossil fuels; individual students agreed less well (median .60 and .40).",
+        "relevance": {
+            "sample.pdf:13:160": 3,
+            "sample.pdf:14:480": 2,
+            "sample.pdf:14:640": 2
+        },
+        "answerable": true,
+        "category": "results"
+    },
+    {
+        "id": "Q025",
+        "question": "What did Miyake and Norman (1979) argue?",
+        "expected_answer": "That it takes considerable domain-specific knowledge to ask good questions.",
+        "relevance": {
+            "sample.pdf:1:160": 3,
+            "sample.pdf:4:320": 1,
+            "sample.pdf:20:640": 1
+        },
+        "answerable": true,
+        "category": "factual"
+    },
+    {
+        "id": "Q026",
+        "question": "What example of progressive inquiry among CSILE students does the paper describe?",
+        "expected_answer": "Students discussed why sponges have three ways of reproducing; one student kept asking why other animals don't, and theorised that only simple animals like sponges reproduce by budding and regeneration.",
+        "relevance": {
+            "sample.pdf:18:0": 3,
+            "sample.pdf:18:160": 3,
+            "sample.pdf:18:320": 3,
+            "sample.pdf:18:480": 1
+        },
+        "answerable": true,
+        "category": "factual"
+    },
+    {
+        "id": "Q027",
+        "question": "What is the 'I need to understand' approach?",
+        "expected_answer": "In a new group approach, each question becomes a problem statement heading a shared CSILE note, and students add entries labeled 'I need to understand'; initial results suggest it elicits higher-quality knowledge-based questions.",
+        "relevance": {
+            "sample.pdf:19:160": 3,
+            "sample.pdf:19:320": 3
+        },
+        "answerable": true,
+        "category": "factual"
+    },
+    {
+        "id": "Q028",
+        "question": "Who funded the research and the CSILE development?",
+        "expected_answer": "The McDonnell Foundation, the Ontario Ministry of Education, and the Social Sciences and Humanities Research Council of Canada; Apple Computer and IBM supported CSILE software and hardware.",
+        "relevance": {
+            "sample.pdf:19:480": 3,
+            "sample.pdf:20:0": 3
+        },
+        "answerable": true,
+        "category": "factual"
+    },
+    {
+        "id": "Q029",
+        "question": "Which teachers are thanked in the acknowledgements?",
+        "expected_answer": "Charles Laver and James Webb, who teach at Huron School.",
+        "relevance": {
+            "sample.pdf:20:0": 3
+        },
+        "answerable": true,
+        "category": "factual"
+    },
+    {
+        "id": "Q030",
+        "question": "What dilemma do the results raise for using student questions in the curriculum?",
+        "expected_answer": "The condition that best elicited knowledge-based questions was one where children assumed their questions would not be used to direct study, so structuring the curriculum around students' questions may discourage the very questions that serve it best.",
+        "relevance": {
+            "sample.pdf:16:480": 3,
+            "sample.pdf:17:0": 3
+        },
+        "answerable": true,
+        "category": "synthesis"
+    },
+    {
+        "id": "Q031",
+        "question": "What are the main limitations on generalizing the results?",
+        "expected_answer": "Participants were Grade 5-6 students from advantaged backgrounds used to a program that encouraged self-generated questions; it is unknown whether results hold for younger/older students, other backgrounds, or other school environments.",
+        "relevance": {
+            "sample.pdf:16:0": 3
+        },
+        "answerable": true,
+        "category": "synthesis"
+    },
+    {
+        "id": "Q032",
+        "question": "What statistical software was used for the analyses?",
+        "expected_answer": null,
+        "relevance": {},
+        "answerable": false,
+        "category": "unanswerable"
+    },
+    {
+        "id": "Q033",
+        "question": "How did students' standardized test scores change after a year of using CSILE?",
+        "expected_answer": null,
+        "relevance": {},
+        "answerable": false,
+        "category": "unanswerable"
+    },
+    {
+        "id": "Q034",
+        "question": "What was the participant dropout rate across the three studies?",
+        "expected_answer": null,
+        "relevance": {},
+        "answerable": false,
+        "category": "unanswerable"
+    },
+    {
+        "id": "Q035",
+        "question": "What is the lead author's favourite food?",
+        "expected_answer": null,
+        "relevance": {},
+        "answerable": false,
+        "category": "unanswerable"
+    }
+]
