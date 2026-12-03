@@ -96,7 +96,12 @@ research-paper-intelligence/
 - Ollama
 - Sufficient RAM or GPU memory for the local generation model
 
-### 1. Install dependencies
+### 1. Clone the repository and install dependencies
+
+```powershell
+git clone https://github.com/monishsaii/research-paper-intelligence.git
+cd research-paper-intelligence
+```
 
 From the repository root on Windows PowerShell:
 
@@ -126,12 +131,27 @@ Ensure the Ollama server is running. If it is not already running, use `ollama s
 
 ### 4. Ingest and index documents
 
-Place PDFs you have permission to process in the input directory configured in `main.py` (check that script for the exact path).
+The benchmark PDF is not bundled with the repository. Download the institute-hosted copy to the exact path expected by `main.py`.
 
-```bash
+**Windows (PowerShell):**
+
+```powershell
+New-Item -ItemType Directory -Force data/papers
+Invoke-WebRequest -Uri "https://ikit.org/fulltext/1992_Text-based.pdf" -OutFile "data/papers/sample.pdf"
 python main.py
 python index_documents.py
 ```
+
+**Linux / macOS:**
+
+```bash
+mkdir -p data/papers
+curl --fail --location https://ikit.org/fulltext/1992_Text-based.pdf -o data/papers/sample.pdf
+python main.py
+python index_documents.py
+```
+
+Alternatively, download the PDF manually and save it as `data/papers/sample.pdf`. Use documents you have permission to process. Ingestion generates `data/processed/chunks.json`; indexing loads the chunks into Qdrant. Both the PDF and generated chunks are excluded from Git.
 
 Inspect the vector collection at http://localhost:6333/dashboard if using the default local Qdrant port.
 
@@ -231,7 +251,7 @@ Scardamalia, M., & Bereiter, C. (1992). *Text-Based and Knowledge-Based Question
 - [Paper download (author/institute-hosted copy)](https://ikit.org/fulltext/1992_Text-based.pdf)
 - [Publication DOI](https://doi.org/10.1207/s1532690xci0903_1)
 
-The paper is not redistributed in this repository. Download the same text version, save it as `sample.pdf` in the input directory configured in `main.py`, and regenerate the chunks and index before running the evaluation. The golden dataset and benchmark output are retained for reproducibility. Different PDF versions or chunking settings may change evidence IDs and results.
+The paper is not redistributed in this repository. Download the same text version, save it as `data/papers/sample.pdf`, and regenerate the chunks and index before running the evaluation. The golden dataset and benchmark output are retained for reproducibility. Different PDF versions or chunking settings may change evidence IDs and results.
 
 ### Retrieval benchmark
 
