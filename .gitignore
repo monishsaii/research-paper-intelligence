@@ -1,5 +1,31 @@
-.venv/
+# Python
 __pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and secrets
 .env
-data/papers/
-data/processed/
+.env.*
+!.env.example
+
+# Generated data
+chunks.json
+embeddings/
+*.log
+
+# Database storage
+qdrant_storage/
+redis_data/
+
+# Models and caches
+.cache/
+models/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db

@@ -4,13 +4,12 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
-from src.rag import RAGPipeline
-
+from src.service import RAGService
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
 
-    app.state.pipeline = RAGPipeline()
+    app.state.service = RAGService()
 
     yield
 
@@ -38,8 +37,9 @@ def health():
     return {"status": "ok"}
 
 
+
 @app.post("/api/ask")
-def ask(request: QuestionRequest):
+async def ask(request: QuestionRequest):
 
     if not request.question.strip():
 
@@ -48,7 +48,7 @@ def ask(request: QuestionRequest):
             detail="Question cannot be empty"
         )
 
-    return app.state.pipeline.ask(
+    return await app.state.service.ask(
         question=request.question,
         source=request.source
     )

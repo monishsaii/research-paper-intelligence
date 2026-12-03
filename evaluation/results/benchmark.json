@@ -9,7 +9,7 @@
       "rr": 0.5118279569892473,
       "ndcg": 0.4135962894794752,
       "hit_rate": 0.7096774193548387,
-      "median_latency_ms": 2065.393699995184
+      "median_latency_ms": 2061.3690999998653
     },
     "records": [
       {
@@ -21,7 +21,7 @@
           "sample.pdf:20:160",
           "sample.pdf:19:0"
         ],
-        "latency_ms": 2050.3451000040513,
+        "latency_ms": 2051.701899999898,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -38,7 +38,7 @@
           "sample.pdf:18:480",
           "sample.pdf:7:0"
         ],
-        "latency_ms": 2049.480499998026,
+        "latency_ms": 2072.0856999996613,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -55,7 +55,7 @@
           "sample.pdf:7:0",
           "sample.pdf:21:0"
         ],
-        "latency_ms": 2065.194700000575,
+        "latency_ms": 2070.6585999996605,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -72,7 +72,7 @@
           "sample.pdf:4:0",
           "sample.pdf:17:320"
         ],
-        "latency_ms": 2054.3674000000465,
+        "latency_ms": 2066.8168000011065,
         "precision": 0.2,
         "recall": 0.2,
         "f1": 0.20000000000000004,
@@ -89,7 +89,7 @@
           "sample.pdf:3:0",
           "sample.pdf:16:160"
         ],
-        "latency_ms": 2062.0137000005343,
+        "latency_ms": 2080.6807999997545,
         "precision": 0.2,
         "recall": 0.3333333333333333,
         "f1": 0.25,
@@ -106,7 +106,7 @@
           "sample.pdf:10:320",
           "sample.pdf:15:0"
         ],
-        "latency_ms": 2075.534300005529,
+        "latency_ms": 2080.5917999987287,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -123,7 +123,7 @@
           "sample.pdf:2:320",
           "sample.pdf:4:320"
         ],
-        "latency_ms": 2055.707399995299,
+        "latency_ms": 2075.917699999991,
         "precision": 0.2,
         "recall": 0.3333333333333333,
         "f1": 0.25,
@@ -140,7 +140,7 @@
           "sample.pdf:7:480",
           "sample.pdf:5:320"
         ],
-        "latency_ms": 2076.7691000000923,
+        "latency_ms": 2053.4802000001946,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -157,7 +157,7 @@
           "sample.pdf:3:320",
           "sample.pdf:4:0"
         ],
-        "latency_ms": 2066.8839999998454,
+        "latency_ms": 2063.685799999803,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -174,7 +174,7 @@
           "sample.pdf:16:480",
           "sample.pdf:5:0"
         ],
-        "latency_ms": 2058.358300004329,
+        "latency_ms": 2040.9006000008958,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -191,7 +191,7 @@
           "sample.pdf:11:480",
           "sample.pdf:12:0"
         ],
-        "latency_ms": 2079.48779999424,
+        "latency_ms": 2052.2616999987804,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -208,7 +208,7 @@
           "sample.pdf:6:480",
           "sample.pdf:7:0"
         ],
-        "latency_ms": 2080.9502999982215,
+        "latency_ms": 2041.1325999994006,
         "precision": 0.4,
         "recall": 1.0,
         "f1": 0.5714285714285715,
@@ -225,7 +225,7 @@
           "sample.pdf:4:320",
           "sample.pdf:6:0"
         ],
-        "latency_ms": 2065.4314999992494,
+        "latency_ms": 2060.3618000004644,
         "precision": 0.4,
         "recall": 0.6666666666666666,
         "f1": 0.5,
@@ -242,7 +242,7 @@
           "sample.pdf:4:320",
           "sample.pdf:16:160"
         ],
-        "latency_ms": 2068.2732999994187,
+        "latency_ms": 2066.330800000287,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -259,7 +259,7 @@
           "sample.pdf:7:0",
           "sample.pdf:7:480"
         ],
-        "latency_ms": 2062.864899999113,
+        "latency_ms": 2078.0644999995275,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -276,7 +276,7 @@
           "sample.pdf:4:160",
           "sample.pdf:2:480"
         ],
-        "latency_ms": 2054.973300000711,
+        "latency_ms": 2057.6178999999684,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -293,7 +293,7 @@
           "sample.pdf:8:320",
           "sample.pdf:3:160"
         ],
-        "latency_ms": 2076.959699996223,
+        "latency_ms": 2091.4056000001437,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -310,7 +310,7 @@
           "sample.pdf:7:0",
           "sample.pdf:8:0"
         ],
-        "latency_ms": 2067.109800002072,
+        "latency_ms": 2061.6508000002796,
         "precision": 0.4,
         "recall": 0.5,
         "f1": 0.4444444444444445,
@@ -327,7 +327,7 @@
           "sample.pdf:8:0",
           "sample.pdf:7:480"
         ],
-        "latency_ms": 2063.483500001894,
+        "latency_ms": 2072.72120000016,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -344,7 +344,7 @@
           "sample.pdf:7:480",
           "sample.pdf:8:0"
         ],
-        "latency_ms": 2060.8004000023357,
+        "latency_ms": 2049.7574000000895,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -361,7 +361,7 @@
           "sample.pdf:14:320",
           "sample.pdf:12:0"
         ],
-        "latency_ms": 2068.73149999592,
+        "latency_ms": 2047.534999999698,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -378,7 +378,7 @@
           "sample.pdf:9:480",
           "sample.pdf:12:0"
         ],
-        "latency_ms": 2065.393699995184,
+        "latency_ms": 2060.425600000599,
         "precision": 0.4,
         "recall": 1.0,
         "f1": 0.5714285714285715,
@@ -395,7 +395,7 @@
           "sample.pdf:10:160",
           "sample.pdf:11:480"
         ],
-        "latency_ms": 2052.489300003799,
+        "latency_ms": 2031.8702000004123,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -412,7 +412,7 @@
           "sample.pdf:13:160",
           "sample.pdf:13:0"
         ],
-        "latency_ms": 2038.1338000006508,
+        "latency_ms": 2077.38960000097,
         "precision": 0.6,
         "recall": 1.0,
         "f1": 0.7499999999999999,
@@ -429,7 +429,7 @@
           "sample.pdf:4:320",
           "sample.pdf:18:0"
         ],
-        "latency_ms": 2070.449099999678,
+        "latency_ms": 2055.2498000015476,
         "precision": 0.6,
         "recall": 1.0,
         "f1": 0.7499999999999999,
@@ -446,7 +446,7 @@
           "sample.pdf:17:480",
           "sample.pdf:17:160"
         ],
-        "latency_ms": 2073.2059000001755,
+        "latency_ms": 2061.3690999998653,
         "precision": 0.4,
         "recall": 0.5,
         "f1": 0.4444444444444445,
@@ -463,7 +463,7 @@
           "sample.pdf:17:480",
           "sample.pdf:21:480"
         ],
-        "latency_ms": 2081.331900000805,
+        "latency_ms": 2072.8510999997525,
         "precision": 0.4,
         "recall": 1.0,
         "f1": 0.5714285714285715,
@@ -480,7 +480,7 @@
           "sample.pdf:4:480",
           "sample.pdf:3:480"
         ],
-        "latency_ms": 2078.9675999985775,
+        "latency_ms": 2079.0551000009145,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -497,7 +497,7 @@
           "sample.pdf:15:160",
           "sample.pdf:18:640"
         ],
-        "latency_ms": 2064.1077000036603,
+        "latency_ms": 2051.189100000556,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -514,7 +514,7 @@
           "sample.pdf:1:320",
           "sample.pdf:9:320"
         ],
-        "latency_ms": 2072.692300003837,
+        "latency_ms": 2044.8106000003463,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -531,7 +531,7 @@
           "sample.pdf:4:480",
           "sample.pdf:8:320"
         ],
-        "latency_ms": 2056.6751999940607,
+        "latency_ms": 2044.9168000013742,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -551,7 +551,7 @@
       "rr": 0.6516129032258065,
       "ndcg": 0.5358781237889853,
       "hit_rate": 0.7741935483870968,
-      "median_latency_ms": 2057.393499999307
+      "median_latency_ms": 2067.226799999844
     },
     "records": [
       {
@@ -563,7 +563,7 @@
           "sample.pdf:19:160",
           "sample.pdf:20:480"
         ],
-        "latency_ms": 2058.6342999959015,
+        "latency_ms": 2067.226799999844,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -580,7 +580,7 @@
           "sample.pdf:6:0",
           "sample.pdf:7:0"
         ],
-        "latency_ms": 2045.8725999997114,
+        "latency_ms": 2061.992900000405,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -597,7 +597,7 @@
           "sample.pdf:19:160",
           "sample.pdf:7:320"
         ],
-        "latency_ms": 2058.591000000888,
+        "latency_ms": 2071.6233999992255,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -614,7 +614,7 @@
           "sample.pdf:4:0",
           "sample.pdf:5:320"
         ],
-        "latency_ms": 2042.6626999978907,
+        "latency_ms": 2073.5817000004317,
         "precision": 0.2,
         "recall": 0.2,
         "f1": 0.20000000000000004,
@@ -631,7 +631,7 @@
           "sample.pdf:12:0",
           "sample.pdf:abstract:0"
         ],
-        "latency_ms": 2077.93859999947,
+        "latency_ms": 2059.135499999684,
         "precision": 0.4,
         "recall": 0.6666666666666666,
         "f1": 0.5,
@@ -648,7 +648,7 @@
           "sample.pdf:5:0",
           "sample.pdf:10:160"
         ],
-        "latency_ms": 2062.9373000047053,
+        "latency_ms": 2080.757400000948,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -665,7 +665,7 @@
           "sample.pdf:2:480",
           "sample.pdf:2:320"
         ],
-        "latency_ms": 2068.27340000018,
+        "latency_ms": 2058.549299999868,
         "precision": 0.2,
         "recall": 0.3333333333333333,
         "f1": 0.25,
@@ -682,7 +682,7 @@
           "sample.pdf:7:320",
           "sample.pdf:4:480"
         ],
-        "latency_ms": 2057.7573999980814,
+        "latency_ms": 2071.373999999196,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -699,7 +699,7 @@
           "sample.pdf:7:0",
           "sample.pdf:4:320"
         ],
-        "latency_ms": 2073.437600003672,
+        "latency_ms": 2052.303300000858,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -716,7 +716,7 @@
           "sample.pdf:10:160",
           "sample.pdf:4:320"
         ],
-        "latency_ms": 2072.3084999990533,
+        "latency_ms": 2049.6167999990575,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -733,7 +733,7 @@
           "sample.pdf:12:320",
           "sample.pdf:14:320"
         ],
-        "latency_ms": 2065.0628000003053,
+        "latency_ms": 2074.8588999995263,
         "precision": 0.4,
         "recall": 1.0,
         "f1": 0.5714285714285715,
@@ -750,7 +750,7 @@
           "sample.pdf:13:0",
           "sample.pdf:13:160"
         ],
-        "latency_ms": 2057.393499999307,
+        "latency_ms": 2057.4830999994447,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -767,7 +767,7 @@
           "sample.pdf:10:160",
           "sample.pdf:6:0"
         ],
-        "latency_ms": 2050.926799995068,
+        "latency_ms": 2086.0480000010284,
         "precision": 0.6,
         "recall": 1.0,
         "f1": 0.7499999999999999,
@@ -784,7 +784,7 @@
           "sample.pdf:10:0",
           "sample.pdf:4:320"
         ],
-        "latency_ms": 2053.621800005203,
+        "latency_ms": 2064.506299999266,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -801,7 +801,7 @@
           "sample.pdf:12:320",
           "sample.pdf:14:480"
         ],
-        "latency_ms": 2050.625799995032,
+        "latency_ms": 2058.4139000002324,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -818,7 +818,7 @@
           "sample.pdf:7:0",
           "sample.pdf:5:0"
         ],
-        "latency_ms": 2071.0837000005995,
+        "latency_ms": 2053.297999998904,
         "precision": 0.4,
         "recall": 1.0,
         "f1": 0.5714285714285715,
@@ -835,7 +835,7 @@
           "sample.pdf:7:320",
           "sample.pdf:8:320"
         ],
-        "latency_ms": 2072.575099999085,
+        "latency_ms": 2076.9520000012562,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -852,7 +852,7 @@
           "sample.pdf:7:0",
           "sample.pdf:8:320"
         ],
-        "latency_ms": 2045.7354999962263,
+        "latency_ms": 2068.4667999994417,
         "precision": 0.2,
         "recall": 0.25,
         "f1": 0.22222222222222224,
@@ -869,7 +869,7 @@
           "sample.pdf:8:160",
           "sample.pdf:7:0"
         ],
-        "latency_ms": 2054.6604999981355,
+        "latency_ms": 2083.1508000010217,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -886,7 +886,7 @@
           "sample.pdf:8:320",
           "sample.pdf:7:320"
         ],
-        "latency_ms": 2086.277500005963,
+        "latency_ms": 2055.0044999999955,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -903,7 +903,7 @@
           "sample.pdf:9:480",
           "sample.pdf:14:320"
         ],
-        "latency_ms": 2037.3160000017378,
+        "latency_ms": 2084.211299999879,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -920,7 +920,7 @@
           "sample.pdf:12:0",
           "sample.pdf:11:0"
         ],
-        "latency_ms": 2049.518799998623,
+        "latency_ms": 2061.761699998897,
         "precision": 0.4,
         "recall": 1.0,
         "f1": 0.5714285714285715,
@@ -937,7 +937,7 @@
           "sample.pdf:13:320",
           "sample.pdf:11:160"
         ],
-        "latency_ms": 2105.7265999988886,
+        "latency_ms": 2050.042700000631,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -954,7 +954,7 @@
           "sample.pdf:14:640",
           "sample.pdf:12:320"
         ],
-        "latency_ms": 2025.0115999951959,
+        "latency_ms": 2070.1453999990918,
         "precision": 0.6,
         "recall": 1.0,
         "f1": 0.7499999999999999,
@@ -971,7 +971,7 @@
           "sample.pdf:17:480",
           "sample.pdf:20:480"
         ],
-        "latency_ms": 2061.65090000286,
+        "latency_ms": 2042.484900001,
         "precision": 0.6,
         "recall": 1.0,
         "f1": 0.7499999999999999,
@@ -988,7 +988,7 @@
           "sample.pdf:15:480",
           "sample.pdf:17:320"
         ],
-        "latency_ms": 2038.507799996296,
+        "latency_ms": 2064.9850000008882,
         "precision": 0.4,
         "recall": 0.5,
         "f1": 0.4444444444444445,
@@ -1005,7 +1005,7 @@
           "sample.pdf:19:480",
           "sample.pdf:6:0"
         ],
-        "latency_ms": 2056.653500003449,
+        "latency_ms": 2061.0144000002038,
         "precision": 0.4,
         "recall": 1.0,
         "f1": 0.5714285714285715,
@@ -1022,7 +1022,7 @@
           "sample.pdf:5:320",
           "sample.pdf:20:320"
         ],
-        "latency_ms": 2044.4470000002184,
+        "latency_ms": 2081.228799999735,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -1039,7 +1039,7 @@
           "sample.pdf:15:320",
           "sample.pdf:15:160"
         ],
-        "latency_ms": 2047.5644000034663,
+        "latency_ms": 2085.6807000000117,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -1056,7 +1056,7 @@
           "sample.pdf:1:320",
           "sample.pdf:4:320"
         ],
-        "latency_ms": 2070.5993000010494,
+        "latency_ms": 2068.564299999707,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -1073,7 +1073,7 @@
           "sample.pdf:8:320",
           "sample.pdf:19:480"
         ],
-        "latency_ms": 2049.4332000016584,
+        "latency_ms": 2078.5112000012305,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -1093,7 +1093,7 @@
       "rr": 0.8978494623655914,
       "ndcg": 0.7891661320909811,
       "hit_rate": 0.9354838709677419,
-      "median_latency_ms": 2603.498699994816
+      "median_latency_ms": 2672.493799998847
     },
     "records": [
       {
@@ -1105,7 +1105,7 @@
           "sample.pdf:20:480",
           "sample.pdf:20:640"
         ],
-        "latency_ms": 2517.495100000815,
+        "latency_ms": 2532.5998999996955,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -1122,7 +1122,7 @@
           "sample.pdf:20:480",
           "sample.pdf:20:320"
         ],
-        "latency_ms": 2569.506799998635,
+        "latency_ms": 2631.8922999998904,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -1139,7 +1139,7 @@
           "sample.pdf:20:160",
           "sample.pdf:7:320"
         ],
-        "latency_ms": 2488.9126000052784,
+        "latency_ms": 2526.1262000003626,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -1156,7 +1156,7 @@
           "sample.pdf:3:320",
           "sample.pdf:5:320"
         ],
-        "latency_ms": 2439.761499997985,
+        "latency_ms": 2455.9267000004184,
         "precision": 0.4,
         "recall": 0.4,
         "f1": 0.4000000000000001,
@@ -1173,7 +1173,7 @@
           "sample.pdf:14:480",
           "sample.pdf:11:480"
         ],
-        "latency_ms": 2618.8610999961384,
+        "latency_ms": 2694.836900000155,
         "precision": 0.2,
         "recall": 0.3333333333333333,
         "f1": 0.25,
@@ -1190,7 +1190,7 @@
           "sample.pdf:3:0",
           "sample.pdf:2:0"
         ],
-        "latency_ms": 2667.563599999994,
+        "latency_ms": 2662.6343999996607,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -1207,7 +1207,7 @@
           "sample.pdf:2:320",
           "sample.pdf:4:160"
         ],
-        "latency_ms": 2521.935400000075,
+        "latency_ms": 2651.1532999993506,
         "precision": 0.2,
         "recall": 0.3333333333333333,
         "f1": 0.25,
@@ -1224,7 +1224,7 @@
           "sample.pdf:10:0",
           "sample.pdf:5:0"
         ],
-        "latency_ms": 2730.2239000055124,
+        "latency_ms": 2806.161099999372,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -1241,7 +1241,7 @@
           "sample.pdf:15:320",
           "sample.pdf:4:320"
         ],
-        "latency_ms": 2558.0785000056494,
+        "latency_ms": 2689.555400000245,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -1258,7 +1258,7 @@
           "sample.pdf:10:160",
           "sample.pdf:10:0"
         ],
-        "latency_ms": 2542.0596999974805,
+        "latency_ms": 2690.008300000045,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -1275,7 +1275,7 @@
           "sample.pdf:10:160",
           "sample.pdf:13:0"
         ],
-        "latency_ms": 2458.9103999969666,
+        "latency_ms": 2522.9506000014226,
         "precision": 0.4,
         "recall": 1.0,
         "f1": 0.5714285714285715,
@@ -1292,7 +1292,7 @@
           "sample.pdf:13:0",
           "sample.pdf:7:480"
         ],
-        "latency_ms": 2598.1835999991745,
+        "latency_ms": 2685.3508000003785,
         "precision": 0.4,
         "recall": 1.0,
         "f1": 0.5714285714285715,
@@ -1309,7 +1309,7 @@
           "sample.pdf:3:320",
           "sample.pdf:4:320"
         ],
-        "latency_ms": 2662.650999998732,
+        "latency_ms": 2783.1686999998055,
         "precision": 0.6,
         "recall": 1.0,
         "f1": 0.7499999999999999,
@@ -1326,7 +1326,7 @@
           "sample.pdf:7:0",
           "sample.pdf:2:0"
         ],
-        "latency_ms": 2677.112199999101,
+        "latency_ms": 2763.8721999992413,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -1343,7 +1343,7 @@
           "sample.pdf:15:160",
           "sample.pdf:7:160"
         ],
-        "latency_ms": 2603.498699994816,
+        "latency_ms": 2698.627200001283,
         "precision": 0.4,
         "recall": 1.0,
         "f1": 0.5714285714285715,
@@ -1360,7 +1360,7 @@
           "sample.pdf:3:320",
           "sample.pdf:7:480"
         ],
-        "latency_ms": 2630.1804000031552,
+        "latency_ms": 2747.3480999997264,
         "precision": 0.4,
         "recall": 1.0,
         "f1": 0.5714285714285715,
@@ -1377,7 +1377,7 @@
           "sample.pdf:9:160",
           "sample.pdf:8:0"
         ],
-        "latency_ms": 2563.524699995469,
+        "latency_ms": 2647.8843000004417,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -1394,7 +1394,7 @@
           "sample.pdf:7:320",
           "sample.pdf:1:0"
         ],
-        "latency_ms": 2525.0486000004457,
+        "latency_ms": 2575.726899998699,
         "precision": 0.4,
         "recall": 0.5,
         "f1": 0.4444444444444445,
@@ -1411,7 +1411,7 @@
           "sample.pdf:8:160",
           "sample.pdf:7:0"
         ],
-        "latency_ms": 2622.237199997471,
+        "latency_ms": 2672.493799998847,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -1428,7 +1428,7 @@
           "sample.pdf:7:480",
           "sample.pdf:4:320"
         ],
-        "latency_ms": 2772.3747999989428,
+        "latency_ms": 2738.552599999821,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -1445,7 +1445,7 @@
           "sample.pdf:14:480",
           "sample.pdf:10:0"
         ],
-        "latency_ms": 2620.721599996614,
+        "latency_ms": 2597.117499999513,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -1462,7 +1462,7 @@
           "sample.pdf:11:160",
           "sample.pdf:13:320"
         ],
-        "latency_ms": 2597.156799994991,
+        "latency_ms": 2535.341699998753,
         "precision": 0.4,
         "recall": 1.0,
         "f1": 0.5714285714285715,
@@ -1479,7 +1479,7 @@
           "sample.pdf:13:320",
           "sample.pdf:15:0"
         ],
-        "latency_ms": 2588.3879999964847,
+        "latency_ms": 2601.1123999996926,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -1496,7 +1496,7 @@
           "sample.pdf:15:160",
           "sample.pdf:14:640"
         ],
-        "latency_ms": 2626.5905999971437,
+        "latency_ms": 2596.476000000621,
         "precision": 0.6,
         "recall": 1.0,
         "f1": 0.7499999999999999,
@@ -1513,7 +1513,7 @@
           "sample.pdf:17:480",
           "sample.pdf:4:160"
         ],
-        "latency_ms": 2526.3740999944275,
+        "latency_ms": 2496.809599999324,
         "precision": 0.6,
         "recall": 1.0,
         "f1": 0.7499999999999999,
@@ -1530,7 +1530,7 @@
           "sample.pdf:19:160",
           "sample.pdf:17:320"
         ],
-        "latency_ms": 2635.8773999963887,
+        "latency_ms": 2710.444699998334,
         "precision": 0.4,
         "recall": 0.5,
         "f1": 0.4444444444444445,
@@ -1547,7 +1547,7 @@
           "sample.pdf:17:0",
           "sample.pdf:14:320"
         ],
-        "latency_ms": 2610.7944999967003,
+        "latency_ms": 2701.520700000401,
         "precision": 0.4,
         "recall": 1.0,
         "f1": 0.5714285714285715,
@@ -1564,7 +1564,7 @@
           "sample.pdf:18:640",
           "sample.pdf:5:160"
         ],
-        "latency_ms": 2540.1846999957343,
+        "latency_ms": 2633.643799999845,
         "precision": 0.2,
         "recall": 0.5,
         "f1": 0.28571428571428575,
@@ -1581,7 +1581,7 @@
           "sample.pdf:9:480",
           "sample.pdf:20:160"
         ],
-        "latency_ms": 2681.222400002298,
+        "latency_ms": 2680.5731000004016,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
@@ -1598,7 +1598,7 @@
           "sample.pdf:9:160",
           "sample.pdf:1:320"
         ],
-        "latency_ms": 2611.3177000006544,
+        "latency_ms": 2676.828999999998,
         "precision": 0.4,
         "recall": 1.0,
         "f1": 0.5714285714285715,
@@ -1615,7 +1615,7 @@
           "sample.pdf:16:480",
           "sample.pdf:10:160"
         ],
-        "latency_ms": 2667.140900004597,
+        "latency_ms": 2730.252699999255,
         "precision": 0.2,
         "recall": 1.0,
         "f1": 0.33333333333333337,
