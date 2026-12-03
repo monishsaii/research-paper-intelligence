@@ -29,3 +29,6 @@ models/
 # Operating system
 .DS_Store
 Thumbs.db
+
+#PDFs
+*.pdf

@@ -11,8 +11,8 @@ A local-first Retrieval-Augmented Generation (RAG) system for querying research 
 - Cross-encoder reranking using MS MARCO MiniLM.
 - Context construction and source-grounded answer generation using Ollama.
 - Citation validation and abstention when sufficient evidence is unavailable.
-- FastAPI service and Redis response caching.
-- Chapter 14 design includes asynchronous request handling, concurrency limits, timeouts, retries, observability, tenant filtering and rate limiting. Verify these controls in the implementation before relying on them in production.
+- FastAPI service with asynchronous request handling, Redis response caching, and bounded pipeline concurrency.
+- Evaluation scripts for retrieval quality and abstention, with a golden dataset and benchmark output.
 
 ## Architecture
 
@@ -30,7 +30,7 @@ flowchart TD
     H --> I[Context construction]
     I --> J[Local LLM via Ollama]
     J --> K[Citation validation]
-    K --> L[Grounded answer]
+    K --> L[Grounded answer or abstention]
 ```
 
 ## Technology stack
@@ -46,47 +46,52 @@ flowchart TD
 | Reranking | cross-encoder/ms-marco-MiniLM-L6-v2 |
 | Generation | Ollama, Qwen2.5 7B |
 | API | FastAPI, Uvicorn |
-| Cache | Redis |
+| Cache infrastructure | Redis (response cache) |
 | Infrastructure | Docker Compose |
 
 ## Project structure
 
-Expected layout through Chapter 14 (adjust paths if your implementation differs):
+Repository structure:
 
 ```text
 research-paper-intelligence/
-├── data/
-│   ├── papers/
-│   └── processed/
-│       └── chunks.json
-├── src/
-│   ├── ingestion.py
-│   ├── chunking.py
-│   ├── vector_store.py
-│   ├── lexical_search.py
-│   ├── hybrid_search.py
-│   ├── reranker.py
-│   ├── retrieval.py
-│   ├── context_builder.py
-│   ├── generator.py
-│   ├── rag.py
-│   ├── cache.py
-│   └── service.py
-├── main.py
-├── index_documents.py
-├── search.py
-├── ask.py
+├── README.md
+├── .gitignore
 ├── api.py
+├── ask.py
 ├── compose.yaml
+├── index_documents.py
+├── main.py
 ├── requirements.txt
-└── README.md
+├── search.py
+├── evaluation/
+│   ├── evaluate.py
+│   ├── evaluate_abstention.py
+│   ├── golden.json
+│   ├── metrics.py
+│   └── results/benchmark.json
+└── src/
+    ├── __init__.py
+    ├── cache.py
+    ├── chunking.py
+    ├── context_builder.py
+    ├── generator.py
+    ├── hybrid_search.py
+    ├── ingestion.py
+    ├── lexical_search.py
+    ├── metadata.py
+    ├── rag.py
+    ├── reranker.py
+    ├── retrieval.py
+    ├── service.py
+    └── vector_store.py
 ```
 
 ## Getting started
 
 ### Prerequisites
 
-- Python (use the version compatible with the pinned dependencies)
+- Python (dependencies are currently unpinned; use a compatible version)
 - Docker and Docker Compose
 - Ollama
 - Sufficient RAM or GPU memory for the local generation model
@@ -121,7 +126,7 @@ Ensure the Ollama server is running. If it is not already running, use `ollama s
 
 ### 4. Ingest and index documents
 
-Place PDFs you have permission to process in `data/papers/`.
+Place PDFs you have permission to process in the input directory configured in `main.py` (check that script for the exact path).
 
 ```bash
 python main.py
@@ -153,7 +158,40 @@ For unsupported questions, the intended behavior is to abstain rather than inven
 python -m uvicorn api:app --reload
 ```
 
-Open http://localhost:8000/docs to inspect the actual API routes and request schemas. The route names and payloads depend on the implementation.
+Open http://localhost:8000/docs for interactive API documentation.
+
+| Method | Route | Purpose |
+|---|---|---|
+| GET | `/health` | Basic application liveness check |
+| POST | `/api/ask` | Submit a research question with an optional source |
+
+Example (PowerShell):
+
+```powershell
+Invoke-RestMethod -Uri http://localhost:8000/health
+Invoke-RestMethod -Method Post -Uri http://localhost:8000/api/ask -ContentType 'application/json' -Body (@{question='Who authored the paper?'; source='sample.pdf'} | ConvertTo-Json)
+```
+
+The request accepts a question of 1–2,000 characters and an optional `source` string. Whitespace-only questions are rejected. The API initializes `RAGService` once during application startup. The `/health` route reports liveness only, not dependency readiness.
+
+### Generation configuration
+
+| Setting | Value |
+|---|---|
+| Model | `qwen2.5:7b` |
+| Ollama endpoint | `http://localhost:11434` |
+| Timeout | 120 seconds |
+| Temperature | 0.1 |
+| Context window | 8192 tokens |
+| Generation limit | 1024 tokens |
+
+The generator uses a Pydantic JSON schema with `answer`, `citations`, and `insufficient_evidence` fields. The prompt requests inline citations and treats document content as untrusted evidence. These constraints reduce risk but do not guarantee factual accuracy or prompt-injection resistance.
+
+## API service and caching
+
+The service initializes a single RAG pipeline at application startup. Redis cache lookups and synchronous pipeline calls are offloaded using `asyncio.to_thread()`. An `asyncio.Semaphore(1)` limits concurrent pipeline executions per service instance. Cache keys incorporate the question, source, local single-user scope, index version and pipeline version. Successful results are cached; Redis operation failures are handled without preventing inference. Responses include a `cache_hit` flag.
+
+The current index and pipeline version keys are fixed at `v1`; change the relevant version or invalidate stale cache entries when rebuilding the index or changing pipeline behavior. This is a local single-user service, not an authenticated multi-tenant deployment.
 
 ## How retrieval works
 
@@ -177,7 +215,54 @@ Evaluate the system using a fixed set of questions and manually verified paper p
 | Abstention accuracy | Whether unsupported questions are rejected |
 | Latency | End-to-end and component-level response times |
 
-No benchmark results are claimed here; run the evaluation before reporting performance numbers.
+Run the included evaluation scripts from the repository root:
+
+```bash
+python -m evaluation.evaluate
+python -m evaluation.evaluate_abstention
+```
+
+The repository contains `evaluation/golden.json` and `evaluation/results/benchmark.json`.
+
+### Benchmark dataset
+
+Scardamalia, M., & Bereiter, C. (1992). *Text-Based and Knowledge-Based Questioning by Children*. Cognition and Instruction, 9(3), 177–199.
+
+- [Paper download (author/institute-hosted copy)](https://ikit.org/fulltext/1992_Text-based.pdf)
+- [Publication DOI](https://doi.org/10.1207/s1532690xci0903_1)
+
+The paper is not redistributed in this repository. Download the same text version, save it as `sample.pdf` in the input directory configured in `main.py`, and regenerate the chunks and index before running the evaluation. The golden dataset and benchmark output are retained for reproducibility. Different PDF versions or chunking settings may change evidence IDs and results.
+
+### Retrieval benchmark
+
+Local retrieval evaluation on 31 questions over `sample.pdf`, with K=5 for each strategy (higher is better except latency):
+
+| Metric | Dense | Hybrid | Hybrid + reranking |
+|---|---:|---:|---:|
+| Precision | 0.2065 | 0.2323 | **0.2903** |
+| Recall | 0.5011 | 0.5952 | **0.7763** |
+| F1 | 0.2801 | 0.3198 | **0.4037** |
+| Mean reciprocal rank (MRR) | 0.5118 | 0.6516 | **0.8978** |
+| nDCG | 0.4136 | 0.5359 | **0.7892** |
+| Hit rate | 70.97% | 77.42% | **93.55%** |
+| Median latency (ms) | **2061.37** | 2067.23 | 2672.49 |
+
+Compared with dense retrieval, the reranked pipeline improved recall by 54.9%, MRR by 75.4%, and nDCG by 90.8% (relative improvements). Hit rate increased by 22.58 percentage points (22/31 to 29/31 questions), with a 29.6% increase in median retrieval latency. The reranked strategy missed Q003 and Q008.
+
+### Answer-versus-abstain evaluation
+
+| Outcome | Count |
+|---|---:|
+| Correct answer action | 31 |
+| Correct abstention | 4 |
+| False abstention | 0 |
+| Unsupported answer action | 0 |
+| System error | 0 |
+| Total | 35 |
+
+All 35 answer-versus-abstain decisions were correct on this evaluation set. This measures decision accuracy, not factual answer accuracy, citation correctness, or hallucination rate.
+
+**Benchmark scope:** These are reported results from the project's local evaluation. The retrieval benchmark covers one paper and 31 questions at K=5. Evaluation hardware and independence of the test questions from development have not been confirmed. Latency is retrieval benchmark latency, not end-to-end generation latency. Results should not be generalized to unseen research papers without further evaluation.
 
 ## Troubleshooting
 
@@ -192,7 +277,12 @@ No benchmark results are claimed here; run the evaluation before reporting perfo
 - PDF extraction quality can vary with scanned documents, tables, equations and multi-column layouts.
 - Retrieval may miss relevant evidence; citations alone do not guarantee factual correctness.
 - Local inference performance depends on available hardware.
-- Formal evaluation, integration tests, improved PDF layout handling and deployment hardening are recommended next steps.
+- Broader held-out evaluation, answer faithfulness and citation correctness tests, improved PDF layout handling and deployment hardening are recommended next steps.
+- Python dependencies and the Qdrant Docker image are not pinned; exact reproduction across environments is not guaranteed.
+
+## Repository contents and data
+
+The source code, evaluation labels and reported benchmark results are tracked. PDFs, generated chunks, local environments and database storage are excluded. Qdrant and Redis use Docker named volumes and bind to localhost.
 
 ## Author
 
